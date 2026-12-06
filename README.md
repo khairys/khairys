@@ -1,6 +1,6 @@
 ### Hi, I'm Agathan 👋
 
-Informatics student at **Universitas Diponegoro** (GPA 3.80/4.00, class of 2027) and CTO of **[BookQu](https://bookqu.my.id)**, a multi-tenant booking SaaS. I mostly build backend-heavy web apps with Laravel, TypeScript, and Python, and I care about tests, CI/CD, and keeping production systems safe.
+Informatics student at **Universitas Diponegoro** and CTO of **[BookQu](https://bookqu.my.id)**, a multi-tenant booking SaaS. I mostly build backend-heavy web apps with Laravel, TypeScript, and Python, and I care about tests, CI/CD, and keeping production systems safe.
 
 Currently looking for **software engineering internships in 2027**.
 
