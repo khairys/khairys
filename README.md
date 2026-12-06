@@ -22,4 +22,4 @@ Currently looking for **software engineering internships in 2027**.
 **Testing & DevOps:** PHPUnit · pytest · GitHub Actions CI/CD
 
 #### Elsewhere
-[LinkedIn](https://www.linkedin.com/in/agathan-khairy-bowo-laksono-2b8b402a8)
+[LinkedIn](https://www.linkedin.com/in/agathankhairy)
